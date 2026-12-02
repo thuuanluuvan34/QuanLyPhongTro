@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_card_rounded">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/txtUsernameRole"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="admin (ADMIN)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A" />
+
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HOẠT ĐỘNG"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#16A34A"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:background="@drawable/bg_icon_green" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtFullNamePhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="👤 System Administrator  |  📞 0900000000"
+        android:textSize="14sp"
+        android:textColor="#475569" />
+
+</LinearLayout>

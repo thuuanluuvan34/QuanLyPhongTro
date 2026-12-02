@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_card_rounded">
+
+    <!-- TOP ROW: ROOM & STATUS -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/txtRoomTenant"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Phòng P.101 - Nguyễn Văn An"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A" />
+
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CHƯA TRẢ (NỢ)"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#DC2626"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:background="@drawable/bg_icon_pink" />
+    </LinearLayout>
+
+    <!-- MIDDLE ROW: MONTH & BREAKDOWN TABLE -->
+    <TextView
+        android:id="@+id/txtMonth"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tháng: 2024-01"
+        android:textSize="14sp"
+        android:textColor="#475569"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/txtBreakdown"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Phòng: 2.000.000đ | Điện: 157.500đ | Nước: 80.000đ | Khác: 50.000đ"
+        android:textSize="13sp"
+        android:textColor="#64748B"
+        android:layout_marginBottom="10dp" />
+
+    <!-- BOTTOM ROW: TOTAL -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/txtTotal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tổng: 2.287.500 VNĐ"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#2563EB" />
+    </LinearLayout>
+
+</LinearLayout>

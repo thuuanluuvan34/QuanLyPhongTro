@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_card_rounded">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/txtRoomNumber"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Phòng P.101"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A" />
+
+        <TextView
+            android:id="@+id/txtRoomStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ĐANG THUÊ"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#16A34A"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:background="@drawable/bg_icon_green" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtRoomDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Giá: 2.000.000 VNĐ | Diện tích: 25m²"
+        android:textSize="14sp"
+        android:textColor="#2563EB"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/txtRoomDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mô tả: Phòng thoáng mát, có gác lửng"
+        android:textSize="13sp"
+        android:textColor="#64748B" />
+
+</LinearLayout>

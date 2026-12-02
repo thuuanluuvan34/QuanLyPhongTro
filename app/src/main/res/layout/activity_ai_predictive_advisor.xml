@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/bg_owner_screen">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- TOP HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="14dp"
+            android:text="←  Quay lại"
+            android:textAllCaps="false"
+            android:textColor="#2563EB"
+            android:background="@drawable/bg_back_button"
+            android:stateListAnimator="@null"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="AI Dự Báo &amp; Phòng Ngừa"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="#0F172A"
+                android:gravity="end" />
+        </LinearLayout>
+
+        <!-- CARD 1: STATS SUMMARY -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="4dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📈 Tổng Hợp Thống Kê Thời Gian Thực"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2563EB"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/txtStatsSummary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Đang tổng hợp dữ liệu..."
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="4dp"
+                android:padding="12dp"
+                android:background="@drawable/bg_icon_blue" />
+        </LinearLayout>
+
+        <!-- CARD 2: PREDICTED ISSUES -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="4dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚠️ Dự Báo Vấn Đề Tiềm Ẩn (AI Prediction)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#DC2626"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/txtPredictedIssues"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Đang phân tích rủi ro..."
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="4dp"
+                android:padding="12dp"
+                android:background="@drawable/bg_icon_pink" />
+        </LinearLayout>
+
+        <!-- CARD 3: PREVENTIVE CONTINGENCY PLAN -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="4dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🛡️ Kế Hoạch Phòng Ngừa &amp; Hành Động"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#16A34A"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/txtContingencyPlan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Đang lập kế hoạch phòng ngừa..."
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="4dp"
+                android:padding="12dp"
+                android:background="@drawable/bg_icon_green" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnRunAnalysis"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="🔄 Chạy Lại Mô Hình Phân Tích AI"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_button_rounded"
+            android:elevation="4dp" />
+
+    </LinearLayout>
+</ScrollView>

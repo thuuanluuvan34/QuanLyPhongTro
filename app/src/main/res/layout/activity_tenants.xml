@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@drawable/bg_owner_screen">
+
+    <!-- TOP HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="14dp"
+            android:text="←  Quay lại"
+            android:textAllCaps="false"
+            android:textColor="#2563EB"
+            android:background="@drawable/bg_back_button"
+            android:stateListAnimator="@null"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Quản Lý Khách Thuê"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A"
+            android:gravity="end" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnAddTenant"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="+ Thêm Khách Thuê"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_button_rounded"
+        android:layout_marginBottom="12dp"
+        android:elevation="4dp"/>
+
+    <!-- SEARCH BAR -->
+    <EditText
+        android:id="@+id/etSearchTenants"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_edittext"
+        android:hint="Tìm kiếm theo tên, SĐT, CCCD..."
+        android:inputType="text"
+        android:paddingHorizontal="16dp"
+        android:textSize="14sp"
+        android:layout_marginBottom="16dp"
+        android:importantForAutofill="no"
+        android:singleLine="true"
+        android:textColor="#0F172A"
+        android:textColorHint="#94A3B8" />
+
+    <!-- CARD LIST CONTAINER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:padding="0dp"
+        android:orientation="vertical">
+
+        <ListView
+            android:id="@+id/lvTenants"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@android:color/transparent"
+            android:dividerHeight="8dp"/>
+    </LinearLayout>
+
+</LinearLayout>

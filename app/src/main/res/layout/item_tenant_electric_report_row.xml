@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_card_rounded"
+    android:layout_marginBottom="12dp"
+    android:elevation="2dp">
+
+    <!-- Header: Room & Tenant -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:id="@+id/txtRoomTenant"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="🏠 Phòng P.101 - Nguyễn Văn An"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A" />
+
+        <TextView
+            android:id="@+id/txtMonth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tháng 01/2024"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#2563EB"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="5dp"
+            android:background="@drawable/bg_icon_blue" />
+    </LinearLayout>
+
+    <!-- Table Grid / Details -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp"
+        android:baselineAligned="false">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CHỈ SỐ CŨ"
+                android:textSize="11sp"
+                android:textColor="#64748B"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtOldIndex"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="100 kWh"
+                android:textSize="14sp"
+                android:textColor="#0F172A"
+                android:textStyle="bold"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CHỈ SỐ MỚI"
+                android:textSize="11sp"
+                android:textColor="#64748B"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtNewIndex"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="145 kWh"
+                android:textSize="14sp"
+                android:textColor="#0F172A"
+                android:textStyle="bold"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="TIÊU THỤ"
+                android:textSize="11sp"
+                android:textColor="#64748B"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtConsumption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="45 kWh"
+                android:textSize="14sp"
+                android:textColor="#16A34A"
+                android:textStyle="bold"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E2E8F0"
+        android:layout_marginVertical="8dp" />
+
+    <!-- Footer: Date & Photo action prompt -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/txtDate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="📅 Gửi lúc: 2024-01-15"
+            android:textSize="12sp"
+            android:textColor="#64748B" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📸 Xem ảnh công tơ"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#2563EB"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:background="@drawable/bg_chip_blue" />
+    </LinearLayout>
+
+</LinearLayout>

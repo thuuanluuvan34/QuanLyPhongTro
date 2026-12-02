@@ -1,0 +1,563 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_owner_screen"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- WELCOME HEADER -->
+        <LinearLayout
+            android:id="@+id/dashboardHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/bg_dashboard_header"
+            android:elevation="6dp"
+            android:orientation="vertical"
+            android:padding="25dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⌂  SMART RENTAL ENTERPRISE"
+                android:textColor="#E0E7FF"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"/>
+
+            <TextView
+                android:id="@+id/txtOwnerWelcome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="Xin chào, Chủ trọ!"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Hệ thống quản lý vận hành nhà trọ thông minh."
+                android:textColor="#E0E7FF"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="end"
+                android:text="🏢"
+                android:textSize="44sp"/>
+
+        </LinearLayout>
+
+        <!-- REMINDERS -->
+        <LinearLayout
+            android:id="@+id/cardReminders"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_chip_orange"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔔 Cần chú ý"
+                android:textColor="#9A3412"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtReminders"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#7C2D12"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- QUICK STATS -->
+        <LinearLayout
+            android:id="@+id/statsRow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_card_rounded"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:id="@+id/txtStatRooms"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#2563EB"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Tổng phòng"
+                    android:textColor="#64748B"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_card_rounded"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:id="@+id/txtStatOccupied"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#16A34A"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Đang thuê"
+                    android:textColor="#64748B"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_card_rounded"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:id="@+id/txtStatUnpaid"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#DC2626"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="HĐ chưa thu"
+                    android:textColor="#64748B"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ==================== MODULE 1: VẬN HÀNH ==================== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏢 Vận Hành &amp; Khách Thuê"
+            android:textColor="#0F172A"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <LinearLayout
+                android:id="@+id/btnRooms"
+                style="@style/DashboardCard"
+                android:layout_marginEnd="8dp">
+
+                <TextView
+                    style="@style/DashboardIcon"
+                    android:background="@drawable/bg_icon_blue"
+                    android:text="🏠"/>
+
+                <TextView
+                    style="@style/DashboardTitle"
+                    android:text="Quản Lý Phòng"/>
+
+                <TextView
+                    style="@style/DashboardSubtitle"
+                    android:text="Căn hộ &amp; giá thuê"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btnTenants"
+                style="@style/DashboardCard"
+                android:layout_marginStart="8dp">
+
+                <TextView
+                    style="@style/DashboardIcon"
+                    android:background="@drawable/bg_icon_green"
+                    android:text="👥"/>
+
+                <TextView
+                    style="@style/DashboardTitle"
+                    android:text="Khách Thuê"/>
+
+                <TextView
+                    style="@style/DashboardSubtitle"
+                    android:text="Hồ sơ người ở"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:id="@+id/btnContracts"
+                style="@style/DashboardCard"
+                android:layout_width="match_parent"
+                android:layout_height="130dp">
+
+                <TextView
+                    style="@style/DashboardIcon"
+                    android:background="@drawable/bg_icon_purple"
+                    android:text="📄"/>
+
+                <TextView
+                    style="@style/DashboardTitle"
+                    android:text="Hợp Đồng Thuê Trọ"/>
+
+                <TextView
+                    style="@style/DashboardSubtitle"
+                    android:text="Thỏa thuận, cọc &amp; thời hạn hiệu lực"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <!-- ==================== MODULE 2: GIAO DỊCH ==================== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💳 Kế Toán &amp; Thu Ngân"
+            android:textColor="#0F172A"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:id="@+id/btnElectric"
+                style="@style/DashboardCard"
+                android:layout_marginEnd="8dp">
+
+                <TextView
+                    style="@style/DashboardIcon"
+                    android:background="@drawable/bg_icon_orange"
+                    android:text="⚡"/>
+
+                <TextView
+                    style="@style/DashboardTitle"
+                    android:text="Ghi Số Điện"/>
+
+                <TextView
+                    style="@style/DashboardSubtitle"
+                    android:text="EVN &amp; Chỉ số công tơ"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btnBills"
+                style="@style/DashboardCard"
+                android:layout_marginStart="8dp">
+
+                <TextView
+                    style="@style/DashboardIcon"
+                    android:background="@drawable/bg_icon_pink"
+                    android:text="💳"/>
+
+                <TextView
+                    style="@style/DashboardTitle"
+                    android:text="Hóa Đơn &amp; Công Nợ"/>
+
+                <TextView
+                    style="@style/DashboardSubtitle"
+                    android:text="Thanh toán &amp; quản lý nợ"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <!-- ==================== MODULE 3: TÀI CHÍNH & QUẢN TRỊ RỦI RO ==================== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📊 Quản Trị Tài Chính &amp; Rủi Ro"
+            android:textColor="#0F172A"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:id="@+id/btnStatistics"
+                style="@style/DashboardCard"
+                android:layout_marginEnd="8dp">
+
+                <TextView
+                    style="@style/DashboardIcon"
+                    android:background="@drawable/bg_icon_cyan"
+                    android:text="📈"/>
+
+                <TextView
+                    style="@style/DashboardTitle"
+                    android:text="Báo Cáo Lợi Nhuận"/>
+
+                <TextView
+                    style="@style/DashboardSubtitle"
+                    android:text="Doanh thu, chi phí &amp; ròng"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btnFutureReserves"
+                style="@style/DashboardCard"
+                android:layout_marginStart="8dp">
+
+                <TextView
+                    style="@style/DashboardIcon"
+                    android:background="@drawable/bg_icon_orange"
+                    android:text="🛡️"/>
+
+                <TextView
+                    style="@style/DashboardTitle"
+                    android:text="Quỹ Dự Phòng"/>
+
+                <TextView
+                    style="@style/DashboardSubtitle"
+                    android:text="Sơn sửa, bảo trì định kỳ"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <!-- ==================== MODULE 4: TRỢ LÝ AI & QUẢN LÝ SỰ CỐ ==================== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🤖 Trợ Lý AI &amp; Quản Lý Sự Cố"
+            android:textColor="#0F172A"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <LinearLayout
+                android:id="@+id/btnViewTenantReports"
+                style="@style/DashboardCard"
+                android:layout_marginEnd="8dp">
+
+                <TextView
+                    style="@style/DashboardIcon"
+                    android:background="@drawable/bg_icon_pink"
+                    android:text="📋"/>
+
+                <TextView
+                    style="@style/DashboardTitle"
+                    android:text="Sự Cố Khách Gửi"/>
+
+                <TextView
+                    style="@style/DashboardSubtitle"
+                    android:text="Xem báo cáo &amp; ảnh"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btnViewTenantElectrics"
+                style="@style/DashboardCard"
+                android:layout_marginStart="8dp">
+
+                <TextView
+                    style="@style/DashboardIcon"
+                    android:background="@drawable/bg_icon_blue"
+                    android:text="⚡"/>
+
+                <TextView
+                    style="@style/DashboardTitle"
+                    android:text="Số Điện Khách Gửi"/>
+
+                <TextView
+                    style="@style/DashboardSubtitle"
+                    android:text="Xem công tơ &amp; ảnh"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <LinearLayout
+                android:id="@+id/btnGeminiAdvisor"
+                style="@style/DashboardCard"
+                android:layout_width="match_parent"
+                android:layout_height="130dp">
+
+                <TextView
+                    style="@style/DashboardIcon"
+                    android:background="@drawable/bg_icon_cyan"
+                    android:text="🤖"/>
+
+                <TextView
+                    style="@style/DashboardTitle"
+                    android:text="Cố Vấn AI Gemini"/>
+
+                <TextView
+                    style="@style/DashboardSubtitle"
+                    android:text="Sửa chữa sự cố &amp; định giá thiết bị"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="28dp">
+
+            <LinearLayout
+                android:id="@+id/btnHouseRules"
+                style="@style/DashboardCard"
+                android:layout_width="match_parent"
+                android:layout_height="130dp">
+
+                <TextView
+                    style="@style/DashboardIcon"
+                    android:background="@drawable/bg_icon_green"
+                    android:text="📜"/>
+
+                <TextView
+                    style="@style/DashboardTitle"
+                    android:text="Nội Quy &amp; Điều Khoản Nhà Trọ"/>
+
+                <TextView
+                    style="@style/DashboardSubtitle"
+                    android:text="Quy định chung cho các bên"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <!-- ==================== MODULE 5: HỆ THỐNG ==================== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚙️ Hệ Thống &amp; Tài Khoản"
+            android:textColor="#0F172A"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="28dp">
+
+            <LinearLayout
+                android:id="@+id/btnProfile"
+                style="@style/DashboardCard"
+                android:layout_width="match_parent"
+                android:layout_height="120dp">
+
+                <TextView
+                    style="@style/DashboardIcon"
+                    android:background="@drawable/bg_icon_blue"
+                    android:text="⚙️"/>
+
+                <TextView
+                    style="@style/DashboardTitle"
+                    android:text="Hồ Sơ &amp; Cài Đặt Tài Khoản"/>
+
+                <TextView
+                    style="@style/DashboardSubtitle"
+                    android:text="Cập nhật thông tin cá nhân &amp; đổi mật khẩu"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <!-- LOGOUT -->
+        <Button
+            android:id="@+id/btnOwnerLogout"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:background="@drawable/bg_logout"
+            android:backgroundTint="@null"
+            android:text="↪  Đăng xuất hệ thống"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:elevation="4dp"/>
+
+    </LinearLayout>
+</ScrollView>

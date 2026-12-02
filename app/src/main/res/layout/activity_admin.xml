@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_owner_screen"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- WELCOME HEADER -->
+        <LinearLayout
+            android:id="@+id/dashboardHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="28dp"
+            android:background="@drawable/bg_dashboard_header"
+            android:elevation="6dp"
+            android:orientation="vertical"
+            android:padding="25dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🛡️  ADMINISTRATOR DASHBOARD"
+                android:textColor="#E0E7FF"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"/>
+
+            <TextView
+                android:id="@+id/txtAdminWelcome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Xin chào, Quản trị viên!"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Quản lý người dùng, tài khoản và chỉ số hệ thống."
+                android:textColor="#E0E7FF"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="end"
+                android:text="⚡"
+                android:textSize="48sp"/>
+
+        </LinearLayout>
+
+        <!-- SECTION -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Điều khiển hệ thống"
+            android:textColor="#0F172A"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="20dp"
+            android:text="Chọn một mô-đun quản trị"
+            android:textColor="#64748B"
+            android:textSize="14sp"/>
+
+        <!-- ROW 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="28dp">
+
+            <LinearLayout
+                android:id="@+id/btnManageUsers"
+                style="@style/DashboardCard"
+                android:layout_marginEnd="8dp">
+
+                <TextView
+                    style="@style/DashboardIcon"
+                    android:background="@drawable/bg_icon_blue"
+                    android:text="👥"/>
+
+                <TextView
+                    style="@style/DashboardTitle"
+                    android:text="Tài khoản người dùng"/>
+
+                <TextView
+                    style="@style/DashboardSubtitle"
+                    android:text="Quản lý người dùng &amp; chủ trọ"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btnAdminStats"
+                style="@style/DashboardCard"
+                android:layout_marginStart="8dp">
+
+                <TextView
+                    style="@style/DashboardIcon"
+                    android:background="@drawable/bg_icon_cyan"
+                    android:text="📊"/>
+
+                <TextView
+                    style="@style/DashboardTitle"
+                    android:text="Thống kê hệ thống"/>
+
+                <TextView
+                    style="@style/DashboardSubtitle"
+                    android:text="Tổng quan &amp; chỉ số"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- LOGOUT -->
+        <Button
+            android:id="@+id/btnAdminLogout"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:background="@drawable/bg_logout"
+            android:backgroundTint="@null"
+            android:text="↪  Log Out"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:elevation="4dp"/>
+
+    </LinearLayout>
+</ScrollView>

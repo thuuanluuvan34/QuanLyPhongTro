@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_card_rounded">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/txtMonth"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Tháng: 2024-01"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A" />
+
+        <TextView
+            android:id="@+id/txtConsumption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="45 kWh"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#E65100"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:background="@drawable/bg_icon_orange" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtIndexes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⚡ Chỉ số cũ: 100 → Chỉ số mới: 145"
+        android:textSize="14sp"
+        android:textColor="#475569"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/txtTotalCost"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tổng tiền: 157.500 VNĐ"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="#2563EB" />
+
+</LinearLayout>

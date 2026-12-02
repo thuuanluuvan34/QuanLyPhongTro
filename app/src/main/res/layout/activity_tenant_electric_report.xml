@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/bg_owner_screen">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- TOP HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="14dp"
+            android:text="←  Quay lại"
+            android:textAllCaps="false"
+            android:textColor="#2563EB"
+            android:background="@drawable/bg_back_button"
+            android:stateListAnimator="@null"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Ghi Số Điện (Khách Thuê)"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#0F172A"
+                android:gravity="end" />
+        </LinearLayout>
+
+        <!-- FORM CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚡ Gửi chỉ số công tơ điện hàng tháng"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#0F172A"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Chọn tài khoản Chủ trọ (Nhà trọ):"
+                android:textColor="#475569"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerLandlord"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/bg_edittext"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Chọn số phòng:"
+                android:textColor="#475569"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerRoomNumber"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/bg_edittext"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/etTenantName"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Họ tên người thuê"
+                android:inputType="textPersonName"
+                android:paddingHorizontal="14dp"
+                android:background="@drawable/bg_edittext"
+                android:layout_marginBottom="12dp"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/etMonth"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Tháng (VD: 2024-01)"
+                android:inputType="text"
+                android:paddingHorizontal="14dp"
+                android:background="@drawable/bg_edittext"
+                android:layout_marginBottom="12dp"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/etOldIndex"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Chỉ số điện cũ"
+                android:inputType="number"
+                android:paddingHorizontal="14dp"
+                android:background="@drawable/bg_edittext"
+                android:layout_marginBottom="12dp"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/etNewIndex"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Chỉ số điện mới"
+                android:inputType="number"
+                android:paddingHorizontal="14dp"
+                android:background="@drawable/bg_edittext"
+                android:layout_marginBottom="16dp"
+                android:textSize="15sp" />
+
+            <!-- MANDATORY IMAGE SECTION -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📸 Hình ảnh công tơ điện thực tế (BẮT BUỘC):"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#DC2626"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/btnSelectPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Chọn ảnh công tơ điện từ thiết bị"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:background="@drawable/bg_button_rounded"
+                android:layout_marginBottom="12dp" />
+
+            <ImageView
+                android:id="@+id/ivSelectedPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:scaleType="centerCrop"
+                android:background="@drawable/bg_card_rounded"
+                android:layout_marginBottom="20dp"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnSubmitElectricReport"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="GỬI SỐ ĐIỆN KÈM ẢNH"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:background="@drawable/bg_button_rounded"
+                android:elevation="4dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

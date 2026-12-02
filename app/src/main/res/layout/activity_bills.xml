@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@drawable/bg_owner_screen">
+
+    <!-- TOP HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="14dp"
+            android:text="←  Quay lại"
+            android:textAllCaps="false"
+            android:textColor="#2563EB"
+            android:background="@drawable/bg_back_button"
+            android:stateListAnimator="@null"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Quản Lý Hóa Đơn"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A"
+            android:gravity="end" />
+    </LinearLayout>
+
+    <!-- SUMMARY DEBT CARD -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/bg_card_rounded"
+        android:elevation="4dp"
+        android:layout_marginBottom="14dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📊 Tổng quan công nợ hóa đơn"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/txtDebtSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Đang tính toán tổng nợ..."
+            android:textSize="15sp"
+            android:textColor="#DC2626"
+            android:textStyle="bold"
+            android:padding="10dp"
+            android:background="@drawable/bg_icon_pink" />
+    </LinearLayout>
+
+    <!-- ACTION BUTTON -->
+    <Button
+        android:id="@+id/btnAddBill"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="+ Tạo Hóa Đơn Mới"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_button_rounded"
+        android:layout_marginBottom="12dp"
+        android:elevation="4dp"/>
+
+    <!-- FILTER BUTTONS -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="12dp">
+
+        <Button
+            android:id="@+id/btnAllBills"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="42dp"
+            android:text="Tất cả hóa đơn"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_button_rounded"
+            android:layout_marginEnd="6dp" />
+
+        <Button
+            android:id="@+id/btnUnpaidBills"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="42dp"
+            android:text="⚠️ Người nợ hóa đơn"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_button_danger"
+            android:layout_marginStart="6dp" />
+    </LinearLayout>
+
+    <!-- CARD LIST CONTAINER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:padding="0dp"
+        android:orientation="vertical">
+
+        <ListView
+            android:id="@+id/lvBills"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@android:color/transparent"
+            android:dividerHeight="8dp"/>
+    </LinearLayout>
+
+</LinearLayout>

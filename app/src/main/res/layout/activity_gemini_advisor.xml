@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/bg_owner_screen">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- TOP HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="14dp"
+            android:text="←  Quay lại"
+            android:textAllCaps="false"
+            android:textColor="#2563EB"
+            android:background="@drawable/bg_back_button"
+            android:stateListAnimator="@null"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Cố Vấn AI Gemini"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="#0F172A"
+                android:gravity="end" />
+        </LinearLayout>
+
+        <!-- PART 1: FINANCIAL & COST RISK ANALYSIS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="4dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📊 Phần 1: Phân Tích Rủi Ro Tài Chính &amp; Chi Phí"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2563EB"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hệ thống tự động tính toán tổng doanh thu, chi phí bảo trì, thiệt hại thiết bị và tỷ lệ rủi ro tài chính của nhà trọ."
+                android:textSize="14sp"
+                android:textColor="#475569"
+                android:layout_marginBottom="14dp" />
+
+            <Button
+                android:id="@+id/btnFinancialRiskAnalysis"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="📊 Chạy Phân Tích Rủi Ro Tài Chính"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:background="@drawable/bg_button_rounded" />
+        </LinearLayout>
+
+        <!-- PART 2: EQUIPMENT DIAGNOSTIC VIA IMAGE & DESCRIPTION -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="4dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🛠️ Phần 2: Chẩn Đoán Thiết Bị &amp; Sửa Chữa (Kèm Ảnh &amp; Mô Tả)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#DC2626"
+                android:layout_marginBottom="10dp" />
+
+            <EditText
+                android:id="@+id/etItemDesc"
+                android:layout_width="match_parent"
+                android:layout_height="90dp"
+                android:hint="Nhập mô tả vật dụng / sự cố cần sửa chữa (VD: Bình nóng lạnh rò điện, vòi nước gãy...)"
+                android:inputType="textMultiLine"
+                android:gravity="top|start"
+                android:padding="12dp"
+                android:background="@drawable/bg_edittext"
+                android:layout_marginBottom="12dp"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/btnUploadItemPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:text="📸 Tải hình ảnh vật dụng / sự cố lên"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:background="@drawable/bg_button_rounded"
+                android:layout_marginBottom="10dp" />
+
+            <ImageView
+                android:id="@+id/ivItemPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:scaleType="centerCrop"
+                android:background="@drawable/bg_card_rounded"
+                android:layout_marginBottom="14dp"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnAnalyzeItemWithAI"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="🤖 Phân Tích Sự Cố &amp; Ước Tính Chi Phí Bằng AI"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:background="@drawable/bg_button_danger" />
+        </LinearLayout>
+
+        <!-- RESPONSE CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💡 Kết Quả Phân Tích Từ Gemini AI:"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#16A34A"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/tvAiResponse"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Chọn một trong hai phần phân tích ở trên để xem kết quả chi tiết..."
+                android:textSize="15sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="6dp"
+                android:padding="12dp"
+                android:background="@drawable/bg_card_rounded" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

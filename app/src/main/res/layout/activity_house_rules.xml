@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/bg_owner_screen">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- TOP HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="14dp"
+            android:text="←  Quay lại"
+            android:textAllCaps="false"
+            android:textColor="#2563EB"
+            android:background="@drawable/bg_back_button"
+            android:stateListAnimator="@null"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Nội Quy &amp; Điều Khoản"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="#0F172A"
+                android:gravity="end" />
+        </LinearLayout>
+
+        <!-- CARD 1: TENANT RULES -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="4dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👥 NỘI QUY &amp; QUY ĐỊNH CHO NGƯỜI THUÊ"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2563EB"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Giờ giấc &amp; An ninh: Đảm bảo trật tự chung, không gây ồn ào sau 22h đêm. Khách đến chơi phải đăng ký với chủ nhà nếu ở qua đêm.\n\n2. Thanh toán: Tiền phòng, điện, nước và dịch vụ phải thanh toán đầy đủ trước ngày 5 hàng tháng.\n\n3. Giữ gìn tài sản: Không tự ý đục phá tường, lắp đặt thiết bị nặng khi chưa được sự đồng ý của chủ trọ. Bồi thường 100% nếu làm hỏng thiết bị có sẵn.\n\n4. Vệ sinh: Giữ gìn vệ sinh khu vực chung và trong phòng trọ sạch sẽ, đổ rác đúng giờ quy định."
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="4dp" />
+        </LinearLayout>
+
+        <!-- CARD 2: LANDLORD RESPONSIBILITIES -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="4dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🛡️ TRÁCH NHIỆM &amp; CAM KẾT CỦA CHỦ TRỌ"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#16A34A"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Đảm bảo hạ tầng: Cung cấp điện, nước, internet ổn định; bảo trì và sửa chữa kịp thời các thiết bị gắn liền với phòng (điều hòa, bình nóng lạnh, bơm nước).\n\n2. Pháp lý: Đảm bảo quyền sử dụng phòng trọ hợp pháp, hỗ trợ đăng ký tạm trú cho người thuê theo quy định Công an khu vực.\n\n3. Tôn trọng riêng tư: Không tự ý vào phòng trọ khi không có sự đồng ý của người thuê (trường hợp khẩn cấp như hỏa hoạn, ngập lụt).\n\n4. Tiền cọc: Hoàn trả đầy đủ tiền đặt cọc khi kết thúc hợp đồng sau khi thanh toán hết các chi phí phát sinh."
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="4dp" />
+        </LinearLayout>
+
+        <!-- CARD 3: GENERAL LEASE TERMS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📄 ĐIỀU KHOẢN CHẤM DỨT HỢP ĐỒNG"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#DC2626"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Thông báo trước: Cả hai bên muốn chấm dứt hợp đồng trước thời hạn phải thông báo trước cho nhau ít nhất 30 ngày.\n\n2. Vi phạm hợp đồng: Nếu một trong hai bên vi phạm nghiêm trọng nội quy hoặc điều khoản hợp đồng (nợ tiền nhà quá hạn, sử dụng chất cấm, vi phạm pháp luật), bên bị vi phạm có quyền đơn phương chấm dứt hợp đồng và xử lý theo thỏa thuận đặt cọc."
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="4dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

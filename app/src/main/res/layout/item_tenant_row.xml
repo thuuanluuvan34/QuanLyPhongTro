@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_card_rounded"
+    android:elevation="2dp">
+
+    <!-- Header: Name & Gender -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:id="@+id/txtTenantName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="👤 Nguyễn Văn An"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A" />
+
+        <TextView
+            android:id="@+id/txtTenantGender"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NAM"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#2563EB"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="4dp"
+            android:background="@drawable/bg_icon_blue" />
+    </LinearLayout>
+
+    <!-- Details Grid -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp"
+        android:baselineAligned="false">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SỐ ĐIỆN THOẠI"
+                android:textSize="10sp"
+                android:textColor="#64748B"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtTenantPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0905123456"
+                android:textSize="13sp"
+                android:textColor="#0F172A"
+                android:textStyle="bold"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CCCD / CMND"
+                android:textSize="10sp"
+                android:textColor="#64748B"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtTenantIdCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="038203001234"
+                android:textSize="13sp"
+                android:textColor="#0F172A"
+                android:textStyle="bold"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E2E8F0"
+        android:layout_marginVertical="6dp" />
+
+    <!-- Footer: Move-in Date -->
+    <TextView
+        android:id="@+id/txtTenantDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📅 Ngày vào ở: 2024-01-01"
+        android:textSize="12sp"
+        android:textColor="#64748B" />
+
+</LinearLayout>

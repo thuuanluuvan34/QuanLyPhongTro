@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/bg_owner_screen">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- TOP HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="14dp"
+            android:text="←  Quay lại"
+            android:textAllCaps="false"
+            android:textColor="#2563EB"
+            android:background="@drawable/bg_back_button"
+            android:stateListAnimator="@null"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Tài Chính &amp; Lợi Nhuận"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#0F172A"
+                android:gravity="end" />
+        </LinearLayout>
+
+        <!-- REVENUE BY MONTH -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="4dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📈 Doanh thu theo tháng"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#0F172A"
+                android:layout_marginBottom="8dp" />
+
+            <com.example.quanlyphongtro.BarChartView
+                android:id="@+id/chartRevenue"
+                android:layout_width="match_parent"
+                android:layout_height="240dp" />
+        </LinearLayout>
+
+        <!-- VISUAL CHARTS: BAR & PROPORTIONAL BREAKDOWN -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="6dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📊 Biểu Đồ Phân Tích Cột &amp; Tỷ Trọng"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#0F172A"
+                android:layout_marginBottom="14dp" />
+
+            <!-- BAR 1: REVENUE -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💰 Doanh Thu (Revenue)"
+                android:textSize="14sp"
+                android:textColor="#475569"
+                android:layout_marginBottom="4dp" />
+            <ProgressBar
+                style="?android:attr/progressBarStyleHorizontal"
+                android:id="@+id/progressRevenue"
+                android:layout_width="match_parent"
+                android:layout_height="22dp"
+                android:max="100"
+                android:progress="100"
+                android:progressTint="#2563EB"
+                android:layout_marginBottom="12dp" />
+
+            <!-- BAR 2: MAINTENANCE -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🔧 Chi Phí Bảo Trì (Maintenance)"
+                android:textSize="14sp"
+                android:textColor="#475569"
+                android:layout_marginBottom="4dp" />
+            <ProgressBar
+                style="?android:attr/progressBarStyleHorizontal"
+                android:id="@+id/progressMaintenance"
+                android:layout_width="match_parent"
+                android:layout_height="22dp"
+                android:max="100"
+                android:progress="30"
+                android:progressTint="#E65100"
+                android:layout_marginBottom="12dp" />
+
+            <!-- BAR 3: DAMAGES -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚠️ Thiệt Hại Thiết Bị (Damages)"
+                android:textSize="14sp"
+                android:textColor="#475569"
+                android:layout_marginBottom="4dp" />
+            <ProgressBar
+                style="?android:attr/progressBarStyleHorizontal"
+                android:id="@+id/progressDamages"
+                android:layout_width="match_parent"
+                android:layout_height="22dp"
+                android:max="100"
+                android:progress="15"
+                android:progressTint="#DC2626"
+                android:layout_marginBottom="12dp" />
+
+            <!-- BAR 4: NET PROFIT -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📈 Lợi Nhuận Ròng (Net Profit)"
+                android:textSize="14sp"
+                android:textColor="#475569"
+                android:layout_marginBottom="4dp" />
+            <ProgressBar
+                style="?android:attr/progressBarStyleHorizontal"
+                android:id="@+id/progressNetProfit"
+                android:layout_width="match_parent"
+                android:layout_height="22dp"
+                android:max="100"
+                android:progress="55"
+                android:progressTint="#16A34A" />
+        </LinearLayout>
+
+        <!-- KPI GRID / CARDS -->
+
+        <!-- 1. TOTAL REVENUE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="6dp"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/bg_icon_blue"
+                    android:text="💰"
+                    android:textSize="20sp"
+                    android:gravity="center" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="  Tổng Doanh Thu"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#475569" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtTotalRevenue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 VNĐ"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#2563EB" />
+        </LinearLayout>
+
+        <!-- 2. MAINTENANCE COST -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="6dp"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/bg_icon_orange"
+                    android:text="🔧"
+                    android:textSize="20sp"
+                    android:gravity="center" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="  Chi Phí Vận Hành &amp; Tu Sửa"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#475569" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtMaintenanceCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 VNĐ"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#E65100" />
+        </LinearLayout>
+
+        <!-- 3. DAMAGE COST -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="6dp"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/bg_icon_pink"
+                    android:text="⚠️"
+                    android:textSize="20sp"
+                    android:gravity="center" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="  Thiệt Hại &amp; Rủi Ro Thiết Bị"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#475569" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtDamageCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 VNĐ"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#DC2626" />
+        </LinearLayout>
+
+        <!-- 4. RESERVE FUND -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="6dp"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/bg_icon_purple"
+                    android:text="🛡️"
+                    android:textSize="20sp"
+                    android:gravity="center" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="  Quỹ Dự Phòng (Hàng Tháng)"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#475569" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtReserveFund"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 VNĐ"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#7B1FA2" />
+        </LinearLayout>
+
+        <!-- 5. NET PROFIT -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="6dp"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/bg_icon_green"
+                    android:text="📈"
+                    android:textSize="20sp"
+                    android:gravity="center" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="  Lợi Nhuận Ròng Thực Tế"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#475569" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtNetProfit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 VNĐ"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#16A34A" />
+        </LinearLayout>
+
+        <!-- RISK ANALYSIS & OCCUPANCY -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="6dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📊 Đánh Giá Rủi Ro Tài Chính"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#0F172A"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/txtRiskAnalysis"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Đang phân tích..."
+                android:textSize="15sp"
+                android:textColor="#37474F"
+                android:lineSpacingExtra="4dp"
+                android:padding="14dp"
+                android:background="@drawable/bg_card_rounded" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_rounded"
+            android:elevation="6dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏠 Thống Kê Công Suất Phòng"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#0F172A"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/txtRoomStats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Phòng: 0 tổng | 0 đang thuê"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#0277BD"
+                android:padding="14dp"
+                android:background="@drawable/bg_card_rounded" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
